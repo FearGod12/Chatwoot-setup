@@ -1,6 +1,6 @@
 # 🚀 Chatwoot Deployment with Docker (macOS)
 
-This guide walks you through setting up [Chatwoot](https://github.com/chatwoot/chatwoot) on your **MacBook Pro** using Docker for local production-like deployment. Tested as of **2025-08-02**.
+This guide walks you through setting up [Chatwoot](https://github.com/chatwoot/chatwoot) on your machine using Docker for local production-like deployment. Tested as of **2025-08-02**.
 
 ---
 
